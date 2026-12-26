@@ -1,0 +1,16 @@
+# Local Pi state and exports: never add live runtime data to this source tree.
+/local-state/
+/config.yaml
+/.env
+/auth.json
+/sign-in-registration.json
+/webapp-password.txt
+
+# Runtime databases and journal files
+*.db
+*.db-wal
+*.db-shm
+
+# Private SSH material
+/id_*
+/*.pem
